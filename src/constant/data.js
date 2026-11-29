@@ -207,9 +207,9 @@ export const ProjectsItems = [
   {
     id: 2,
     title: "",
-    src: "/images/dash.png",
-    href: "https://chets-data-dashboard-dd78f7093323.herokuapp.com/",
-    text: "Interactive sales analytics dashboard. Built with Django, Django REST Framework, React, and MUI X Charts.",
+    src: "/images/rewards.png",
+    href: "https://neighborhood-rewards-demo-d3f65d8ee05d.herokuapp.com/login",
+    text: "Built with React, TypeScript, Django REST Framework, and PostgreSQL, featuring JWT authentication, and automated testing",
   },
   // {
   //   id: 3,
